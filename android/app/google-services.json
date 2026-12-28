@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "918610902616",
+    "project_id": "casediary-128d2",
+    "storage_bucket": "casediary-128d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918610902616:android:fe42ec2d006786720c942d",
+        "android_client_info": {
+          "package_name": "com.example.casediary"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "918610902616-vfn6etire7neji2d415prdrjc9vn1snr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9iNlGX1-qiZDHqC2fCwO_t7iHGhZ0b5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "918610902616-vfn6etire7neji2d415prdrjc9vn1snr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "918610902616-q0cel7tnggthu34olasbjbh4q6tlnnfh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.casediary"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
