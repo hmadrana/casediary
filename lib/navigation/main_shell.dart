@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import '../data/mock_data.dart';
 import '../models/court_case.dart';
+import '../services/auth_service.dart';
+
 
 class MainShell extends StatefulWidget {
   const MainShell({super.key});
